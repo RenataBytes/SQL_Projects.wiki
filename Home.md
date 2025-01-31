@@ -1,12 +1,12 @@
-#🟣 Project Title
+### 🟣  Project Title
 
 SQL Data Analysis for Business Insights
 
-##🟣 Getting Started
+### 🟣  Getting Started
 
 This project consists of a series of SQL queries designed to perform complex data analysis on various business entities using Oracle Database 21c. It aims to extract insights from employee, department, and location data to aid in strategic business decisions and operational improvements.
 
-###🟣Prerequisites
+### 🟣 Prerequisites
 
 These instructions will guide you to get a copy of the project running on your local machine for development and testing purposes. 
 Follow the deployment notes for tips on deploying the project in a live system.
